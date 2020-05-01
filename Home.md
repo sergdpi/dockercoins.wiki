@@ -12,4 +12,4 @@
 5. Запустити проект з допомогою docker-compose та наявного в проекті конфігураційного файла.
 6. Відкрити в браузері адресу http://127.0.0.1:8000/ та переконатися що програма працює.
 
-![Dockercoins](https://drive.google.com/file/d/1NhGVLgvYe1JwHpD2LjPcikx3gDxZOiUH/view?usp=sharing)
+[Dockercoins](https://drive.google.com/file/d/1NhGVLgvYe1JwHpD2LjPcikx3gDxZOiUH/view?usp=sharing)
